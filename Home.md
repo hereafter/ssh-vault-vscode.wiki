@@ -14,6 +14,8 @@ Here is a demo how it works in action
 ![demo](https://github.com/hereafter/ssh-vault-vscode/blob/main/demo.gif)
 
 
+Read how to manage the credentials 
+[SSH Vault](https://github.com/hereafter/ssh-vault-vscode/wiki/SSH-Vault)
 
 
 
