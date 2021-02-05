@@ -20,3 +20,12 @@ In this case, the app will only work if the uwp app is running.
 # Visual Studio Code
 
 ![vscode](https://github.com/hereafter/ssh-vault-vscode/blob/main/options2.png)
+
+
+**Password Autofill**: This feature requires the background service running. The service is idle until code.exe become the foreground window. Then it will actively monitor if the password prompt is found. If a password prompt is found and it is asking for password of a known ssh target. it fills in the password. 
+
+
+
+
+
+
