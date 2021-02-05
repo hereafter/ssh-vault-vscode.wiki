@@ -25,6 +25,9 @@ In this case, the app will only work if the uwp app is running.
 **Password Autofill**: This feature requires the background service running. The service is idle until code.exe become the foreground window. Then it will actively monitor if the password prompt is found. If a password prompt is found and it is asking for password of a known ssh target. it fills in the password. 
 
 
+**Keyboard shortcut**: The service waits for "Ctrl+V" in Visual Studio Code, then it looks for password prompt. If found, and it is asking for password of a known ssh target. it fills in the password. 
+
+**Press "Enter"**: If a known SSH target password is filled, then follow it by a "Enter" key stroke to continue connecting
 
 
 
