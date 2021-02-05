@@ -19,3 +19,12 @@ Fill in the information with this dialog
 
 Alias and comment are optional. Alias are shown in the vault list as a tag, and comments are tooltip for the list items.
 
+After clicking "Add" in the dialog.
+
+The entity should be listed in the vault.
+
+
+![added](https://github.com/hereafter/ssh-vault-vscode/blob/main/added.png)
+
+
+This vault can store many entities.
