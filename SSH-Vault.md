@@ -28,3 +28,12 @@ The entity should be listed in the vault.
 
 
 This vault can store many entities.
+
+Additionally, here are some brief information on other commands
+
+**Refresh**: loading all entities stored in Windows Credential Manager again.
+**Copy**:  Copy the selected SSH target as a ssh command line, e.g. ssh user@hostname -p 22
+**Details**: review the details of a selected SSH target
+**Edit**: edit details of the selected SSH target
+**Delete**: remove the SSH target from the computer
+
