@@ -31,4 +31,6 @@ In this case, the app will only work if the uwp app is running.
 
 
 
+The passwords are safe
 
+[Privacy Policy](https://github.com/hereafter/ssh-vault-vscode/wiki/Privacy-Policy)
