@@ -9,7 +9,9 @@ After you store your SSH targets here.
 This app will help you to type in those stored passwords in Visual Studio Code if needed.
 
 
+Here is a demo how it works in action
 
+![demo](https://github.com/hereafter/ssh-vault-vscode/blob/main/demo.gif)
 
 
 
