@@ -13,3 +13,9 @@ prepare these information and use "Add" to store it in the vault
 
 ![Add](https://github.com/hereafter/ssh-vault-vscode/blob/main/add1.png)
 
+Fill in the information with this dialog
+
+![add](https://github.com/hereafter/ssh-vault-vscode/blob/main/add2.png)
+
+Alias and comment are optional. Alias are shown in the vault list as a tag, and comments are tooltip for the list items.
+
