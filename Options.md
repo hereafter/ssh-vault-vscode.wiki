@@ -1,4 +1,4 @@
-We developers need more control what is going on under the hood.
+We developers need more control on what is going on under the hood.
 This app provides the options.
 
 # General
