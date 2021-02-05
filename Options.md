@@ -9,6 +9,12 @@ This app by default runs a small service program in background, and it puts an i
 
 ![icon](https://github.com/hereafter/ssh-vault-vscode/blob/main/notification.png)
 
+If the icon is showing the vault with vscode icon, then auto fill is turned on.
+
+Here you may choose to hide the notification icon.
+
+Or if you don't like background service, turn off it.
+In this case, the app will only work if the uwp app is running.
 
 
 # Visual Studio Code
