@@ -1,6 +1,6 @@
 This is not a tutorial to use SSH, nor it is a tutorial to use VS code.
 
-An ssh target is in format of, ssh {username}@{hostname} -p {port}
+An SSH target is in format of, ssh {username}@{hostname} -p {port}
 
 So to store an SSH target credential, you need to fill in the following information
 
