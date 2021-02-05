@@ -42,3 +42,4 @@ Additionally, here are some brief information on other commands
 **Delete**: remove the SSH target from the computer
 
 
+Get to know the [Options](https://github.com/hereafter/ssh-vault-vscode/wiki/Options)
